@@ -1,0 +1,26 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    width: 1283px;
+    margin: auto;
+    font-size: 32px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.Left {
+    width: 550px;
+    height: 400px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content:space-evenly;
+}
+
+main {
+    display: flex;
+    justify-content: space-evenly;
+}
